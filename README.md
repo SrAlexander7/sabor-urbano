@@ -37,3 +37,9 @@ Para ejecutar este proyecto de manera local en otro equipo, se requiere tener in
    ```bash
    git clone https://github.com/SrAlexander7/sabor-urbano
    cd restaurante1
+
+## Diagrama de clases
+
+-**https://drive.google.com/file/d/1066d7f8A3ubBkYuy-X5d8v3xnZS6NkWO/view?usp=drive_link
+
+   
