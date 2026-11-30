@@ -35,5 +35,5 @@ Para ejecutar este proyecto de manera local en otro equipo, se requiere tener in
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone <URL_DE_TU_REPOSITORIO_EN_GITHUB>
+   git clone https://github.com/SrAlexander7/sabor-urbano
    cd restaurante1

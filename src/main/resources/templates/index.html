@@ -5,29 +5,47 @@
     <title>Restaurante Sabor Urbano - Inicio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body class="bg-light">
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<body class="bg-light d-flex flex-column min-vh-100">
+
+<!-- Barra de Navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
     <div class="container">
-        <a class="navbar-brand" href="#" th:href="@{/}">🍽️ Sabor Urbano</a>
-        <div class="navbar-nav">
-            <a class="nav-link" th:href="@{/categorias}">Categorías</a>
-            <a class="nav-link" th:href="@{/productos}">Productos</a>
-            <a class="nav-link" th:href="@{/clientes}">Clientes</a>
-            <a class="nav-link" th:href="@{/pedidos}">Pedidos</a>
+        <a class="navbar-brand fw-bold text-warning" th:href="@{/}">🍔 Sabor Urbano</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" th:href="@{/productos}">Productos</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/categorias}">Categorías</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/clientes}">Clientes</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-2 px-3 fw-bold" th:href="@{/pedidos/nuevo}">Nuevo Pedido</a></li>
+            </ul>
         </div>
     </div>
 </nav>
 
-<div class="container mt-5 text-center">
-    <div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
-        <h1 class="display-5 fw-bold text-danger">Bienvenido a Sabor Urbano</h1>
-        <p class="col-md-8 fs-4 mx-auto text-muted">Sistema de gestión de catálogo y control de pedidos para el restaurante[cite: 1].</p>
-        <hr class="my-4">
-        <div class="d-flex justify-content-center gap-3">
-            <a th:href="@{/productos}" class="btn btn-primary btn-lg">Ver Menú / Productos</a>
-            <a th:href="@{/pedidos/nuevo}" class="btn btn-success btn-lg">Registrar Nuevo Pedido</a>
+<!-- Contenido Principal -->
+<div class="container my-auto py-5 text-center">
+    <div class="p-5 bg-white rounded-4 shadow-sm border-0">
+        <h1 class="display-5 fw-bold text-danger mb-3">Bienvenido a Sabor Urbano</h1>
+        <p class="col-md-8 fs-5 mx-auto text-muted">Sistema digital de gestión de catálogo y control de pedidos para el restaurante.</p>
+        <hr class="my-4 w-50 mx-auto">
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a th:href="@{/productos}" class="btn btn-primary btn-lg px-4 shadow-sm">📋 Ver Menú / Productos</a>
+            <a th:href="@{/pedidos/nuevo}" class="btn btn-success btn-lg px-4 shadow-sm">🛒 Registrar Nuevo Pedido</a>
         </div>
     </div>
 </div>
+
+<!-- Pie de página institucional -->
+<footer class="bg-white text-center py-3 text-muted border-top mt-auto small">
+    <div class="container">
+
+    </div>
+</footer>
+
+<!-- Script de Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
